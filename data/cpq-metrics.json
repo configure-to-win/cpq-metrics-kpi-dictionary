@@ -1,0 +1,289 @@
+[
+  {
+    "metric_id": "SF-001",
+    "category_id": "SPEED_FLOW",
+    "category_name": "Speed and flow",
+    "metric_name": "Total quote turnaround time",
+    "management_question": "How long does a quote take from the agreed starting milestone to customer-ready release?",
+    "definition": "The complete elapsed time required to move a quote from the selected start milestone to customer-ready release.",
+    "formula": "Quote released timestamp − quote request received timestamp",
+    "unit": "Minutes, hours or business days",
+    "grain": "Quote",
+    "required_fields": [
+      "Quote ID",
+      "Quote request received",
+      "Quote released"
+    ],
+    "source_category": "CPQ or workflow events",
+    "measurement_note": "Use one consistent start and end milestone and compare only sufficiently similar quote populations.",
+    "version": "1.0",
+    "last_updated": "2026-08-03"
+  },
+  {
+    "metric_id": "SF-002",
+    "category_id": "SPEED_FLOW",
+    "category_name": "Speed and flow",
+    "metric_name": "Active processing time",
+    "management_question": "How much hands-on work is required to progress a quote?",
+    "definition": "The sum of active work used to prepare, calculate, validate, approve and release the quote.",
+    "formula": "Σ active work across preparation, commercial calculation, validation, approval preparation and release",
+    "unit": "Minutes or hours",
+    "grain": "Quote",
+    "required_fields": [
+      "Quote ID",
+      "Active work durations"
+    ],
+    "source_category": "Process measurement",
+    "measurement_note": "Requires explicit time capture, workflow activity durations or a structured measurement exercise. Do not infer active work from status duration alone.",
+    "version": "1.0",
+    "last_updated": "2026-08-03"
+  },
+  {
+    "metric_id": "SF-003",
+    "category_id": "SPEED_FLOW",
+    "category_name": "Speed and flow",
+    "metric_name": "Waiting time",
+    "management_question": "How much of the quote cycle is blocked by missing information or a pending decision?",
+    "definition": "The sum of elapsed delay while the quote cannot progress because an input, clarification, commercial data or approval decision is still required.",
+    "formula": "Σ blocked elapsed time awaiting inputs, product or pricing data, clarification or approval",
+    "unit": "Minutes or hours",
+    "grain": "Quote",
+    "required_fields": [
+      "Quote ID",
+      "Waiting-state durations"
+    ],
+    "source_category": "Process measurement",
+    "measurement_note": "Define which workflow states represent genuine blocked time and prevent overlap with active processing or rework.",
+    "version": "1.0",
+    "last_updated": "2026-08-03"
+  },
+  {
+    "metric_id": "SF-004",
+    "category_id": "SPEED_FLOW",
+    "category_name": "Speed and flow",
+    "metric_name": "Stale quote rate",
+    "management_question": "What share of open quotes has stopped progressing?",
+    "definition": "The percentage of open quotes with no meaningful activity for longer than an organisation-defined threshold.",
+    "formula": "(Open quotes older than the selected inactivity threshold ÷ all open quotes) × 100",
+    "unit": "Percentage",
+    "grain": "Quote",
+    "required_fields": [
+      "Quote ID",
+      "Quote status",
+      "Last meaningful activity",
+      "Inactivity threshold"
+    ],
+    "source_category": "CPQ or workflow events",
+    "measurement_note": "A stale threshold is a management policy, not an industry constant. Define it by quote type, complexity or expected sales cycle where necessary.",
+    "version": "1.0",
+    "last_updated": "2026-08-03"
+  },
+  {
+    "metric_id": "AE-001",
+    "category_id": "APPROVAL_EFFICIENCY",
+    "category_name": "Approval efficiency",
+    "metric_name": "Approval turnaround time",
+    "management_question": "How long does a quote wait between approval submission and the required decision?",
+    "definition": "The elapsed time between submitting a quote for approval and receiving the decision required for the quote to progress.",
+    "formula": "Approval decided timestamp − approval submitted timestamp",
+    "unit": "Minutes or hours",
+    "grain": "Quote",
+    "required_fields": [
+      "Quote ID",
+      "Approval submitted",
+      "Approval decided"
+    ],
+    "source_category": "CPQ or workflow events",
+    "measurement_note": "Specify whether the metric covers the complete approval cycle, an individual step or the final required decision.",
+    "version": "1.0",
+    "last_updated": "2026-08-03"
+  },
+  {
+    "metric_id": "AE-002",
+    "category_id": "APPROVAL_EFFICIENCY",
+    "category_name": "Approval efficiency",
+    "metric_name": "First-pass approval rate",
+    "management_question": "What share of submitted quotes is approved without correction or resubmission?",
+    "definition": "The percentage of quotes approved on the first submission without being returned, corrected or resubmitted.",
+    "formula": "(Quotes approved on first submission ÷ quotes submitted for approval) × 100",
+    "unit": "Percentage",
+    "grain": "Quote",
+    "required_fields": [
+      "Quote ID",
+      "Approval submissions",
+      "Approval outcomes",
+      "Rework or resubmission indicator"
+    ],
+    "source_category": "CPQ or workflow events",
+    "measurement_note": "Define how withdrawn, superseded and incomplete submissions are treated before calculating the denominator.",
+    "version": "1.0",
+    "last_updated": "2026-08-03"
+  },
+  {
+    "metric_id": "AE-003",
+    "category_id": "APPROVAL_EFFICIENCY",
+    "category_name": "Approval efficiency",
+    "metric_name": "Average approval steps",
+    "management_question": "How many approval steps does a reviewed quote require on average?",
+    "definition": "The mean number of approval steps created for each quote routed for approval.",
+    "formula": "Total approval steps created ÷ quotes routed for approval",
+    "unit": "Number of steps",
+    "grain": "Quote",
+    "required_fields": [
+      "Quote ID",
+      "Approval-step records"
+    ],
+    "source_category": "CPQ or workflow events",
+    "measurement_note": "Fewer steps are not automatically better when the commercial risk requires broader or sequential review.",
+    "version": "1.0",
+    "last_updated": "2026-08-03"
+  },
+  {
+    "metric_id": "AE-004",
+    "category_id": "APPROVAL_EFFICIENCY",
+    "category_name": "Approval efficiency",
+    "metric_name": "Auto-approval rate",
+    "management_question": "What share of evaluated quotes can proceed without manual review?",
+    "definition": "The percentage of quotes automatically approved by configured rules without a manual approver decision.",
+    "formula": "(Quotes auto-approved by configured rules ÷ quotes evaluated by approval logic) × 100",
+    "unit": "Percentage",
+    "grain": "Quote",
+    "required_fields": [
+      "Quote ID",
+      "Approval-rule evaluation",
+      "Approval mode",
+      "Approval outcome"
+    ],
+    "source_category": "CPQ or workflow events",
+    "measurement_note": "Evaluate this KPI together with quote complexity, exception rate, margin risk and policy coverage.",
+    "version": "1.0",
+    "last_updated": "2026-08-03"
+  },
+  {
+    "metric_id": "CC-001",
+    "category_id": "COMMERCIAL_CONTROL",
+    "category_name": "Commercial control",
+    "metric_name": "Discount exception rate",
+    "management_question": "How often does quoted discounting exceed standard guidance or configured rules?",
+    "definition": "The percentage of evaluated quotes that trigger at least one discount exception.",
+    "formula": "(Quotes with one or more discount exceptions ÷ quotes evaluated for discount rules) × 100",
+    "unit": "Percentage",
+    "grain": "Quote",
+    "required_fields": [
+      "Quote ID",
+      "Discount values",
+      "Discount guidance or thresholds",
+      "Rule-evaluation outcomes"
+    ],
+    "source_category": "Commercial-rule evaluation",
+    "measurement_note": "Use the applicable rule version and distinguish quote-level exceptions from individual quote-line exceptions.",
+    "version": "1.0",
+    "last_updated": "2026-08-03"
+  },
+  {
+    "metric_id": "CC-002",
+    "category_id": "COMMERCIAL_CONTROL",
+    "category_name": "Commercial control",
+    "metric_name": "Margin threshold violation rate",
+    "management_question": "What share of evaluated quotes falls below the configured margin threshold?",
+    "definition": "The percentage of evaluated quotes whose selected margin measure is below the applicable configured threshold.",
+    "formula": "(Quotes below the applicable margin threshold ÷ quotes evaluated for that threshold) × 100",
+    "unit": "Percentage",
+    "grain": "Quote",
+    "required_fields": [
+      "Quote ID",
+      "Margin value",
+      "Applicable margin threshold",
+      "Rule-evaluation outcome"
+    ],
+    "source_category": "Commercial-rule evaluation",
+    "measurement_note": "Use a consistent margin definition and apply the correct threshold for the quote, customer, product or commercial policy.",
+    "version": "1.0",
+    "last_updated": "2026-08-03"
+  },
+  {
+    "metric_id": "CC-003",
+    "category_id": "COMMERCIAL_CONTROL",
+    "category_name": "Commercial control",
+    "metric_name": "Floor-price deviation rate",
+    "management_question": "How often does a quote contain pricing below an applicable floor price?",
+    "definition": "The percentage of evaluated quotes containing at least one quote line or quote total below the applicable configured floor price.",
+    "formula": "(Quotes with one or more floor-price deviations ÷ quotes evaluated for floor price) × 100",
+    "unit": "Percentage",
+    "grain": "Quote, based on quote-line evaluation where applicable",
+    "required_fields": [
+      "Quote ID",
+      "Quote-line ID",
+      "Quoted price",
+      "Applicable floor price",
+      "Currency-normalised deviation flag"
+    ],
+    "source_category": "Commercial-rule evaluation",
+    "measurement_note": "Evaluate at quote-line level where required and aggregate the result to a quote-level exception flag without double-counting quotes.",
+    "version": "1.0",
+    "last_updated": "2026-08-03"
+  },
+  {
+    "metric_id": "CC-004",
+    "category_id": "COMMERCIAL_CONTROL",
+    "category_name": "Commercial control",
+    "metric_name": "Rebate-dependent profitability rate",
+    "management_question": "What share of evaluated quotes meets the selected profitability threshold only after expected back-end incentives are included?",
+    "definition": "The percentage of evaluated quotes that do not meet the selected profitability threshold on front-end economics but do meet it after expected back-end rebates or vendor incentives are included.",
+    "formula": "(Quotes meeting the profitability threshold only after expected incentives ÷ quotes evaluated for rebate-dependent profitability) × 100",
+    "unit": "Percentage",
+    "grain": "Quote",
+    "required_fields": [
+      "Quote ID",
+      "Front-end profitability",
+      "Incentive-adjusted profitability",
+      "Selected profitability threshold",
+      "Expected rebate or vendor-incentive values"
+    ],
+    "source_category": "Commercial-rule evaluation",
+    "measurement_note": "Expected incentives are not realised settlement. Preserve the assumptions and incentive version used in the calculation.",
+    "version": "1.0",
+    "last_updated": "2026-08-03"
+  },
+  {
+    "metric_id": "QO-001",
+    "category_id": "QUALITY_OUTCOME",
+    "category_name": "Quality and outcome",
+    "metric_name": "Quote rework rate",
+    "management_question": "What share of completed quotes required repeated work after validation or review?",
+    "definition": "The percentage of completed quotes with at least one recorded rework loop caused by missing inputs, correction, validation findings or approver feedback.",
+    "formula": "(Completed quotes with at least one rework loop ÷ completed quotes) × 100",
+    "unit": "Percentage",
+    "grain": "Quote",
+    "required_fields": [
+      "Quote ID",
+      "Completed quote population",
+      "Rework event or correction indicator"
+    ],
+    "source_category": "CPQ or workflow events",
+    "measurement_note": "Define what constitutes one rework loop and distinguish correction from normal quote development or a customer-requested revision.",
+    "version": "1.0",
+    "last_updated": "2026-08-03"
+  },
+  {
+    "metric_id": "QO-002",
+    "category_id": "QUALITY_OUTCOME",
+    "category_name": "Quality and outcome",
+    "metric_name": "Quote conversion rate",
+    "management_question": "What share of released quotes produces the organisation’s selected positive customer or order outcome?",
+    "definition": "The percentage of released quotes with a known outcome that are accepted, ordered or recorded as won according to one consistent definition.",
+    "formula": "(Accepted or won quotes ÷ released quotes with a known outcome) × 100",
+    "unit": "Percentage",
+    "grain": "Quote",
+    "required_fields": [
+      "Quote ID",
+      "Quote released",
+      "Customer or order outcome",
+      "Outcome date"
+    ],
+    "source_category": "CRM or order outcome",
+    "measurement_note": "Define the outcome, attribution window and treatment of revised, expired or superseded quotes before calculating this KPI.",
+    "version": "1.0",
+    "last_updated": "2026-08-03"
+  }
+]

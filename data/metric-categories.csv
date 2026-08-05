@@ -1,0 +1,5 @@
+category_id,category_name,category_description,display_order,version,last_updated
+SPEED_FLOW,Speed and flow,"Metrics that measure end-to-end elapsed time, active processing, waiting and stalled quote progression.",1,1.0,2026-08-03
+APPROVAL_EFFICIENCY,Approval efficiency,"Metrics that measure approval speed, first-pass success, routing complexity and approval automation.",2,1.0,2026-08-03
+COMMERCIAL_CONTROL,Commercial control,"Metrics that measure discount exceptions, margin threshold violations, floor-price deviations and rebate-dependent profitability.",3,1.0,2026-08-03
+QUALITY_OUTCOME,Quality and outcome,Metrics that measure quote rework and the selected positive customer or order outcome.,4,1.0,2026-08-03

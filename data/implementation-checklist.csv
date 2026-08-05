@@ -1,0 +1,16 @@
+step,check,owner,status,notes,version,last_updated
+1,Define the quote population.,,,,1.0,2026-08-03
+2,Define the start and end milestones.,,,,1.0,2026-08-03
+3,Confirm quote revision and supersession rules.,,,,1.0,2026-08-03
+4,Select the reporting grain.,,,,1.0,2026-08-03
+5,Confirm numerator and denominator for every rate.,,,,1.0,2026-08-03
+6,Map the required timestamps.,,,,1.0,2026-08-03
+7,Map approval events and outcomes.,,,,1.0,2026-08-03
+8,"Map discount, margin and floor-price rules.",,,,1.0,2026-08-03
+9,Define expected rebate or vendor-incentive treatment.,,,,1.0,2026-08-03
+10,Define the quote-conversion outcome.,,,,1.0,2026-08-03
+11,Select analysis dimensions.,,,,1.0,2026-08-03
+12,Validate missing and duplicate data.,,,,1.0,2026-08-03
+13,Calculate an internal baseline.,,,,1.0,2026-08-03
+14,Review dashboard access and ownership.,,,,1.0,2026-08-03
+15,Document metric changes and version history.,,,,1.0,2026-08-03
