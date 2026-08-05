@@ -1,3 +1,4 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21812527.svg)](https://doi.org/10.5281/zenodo.21812527)
 # CPQ Metrics & KPI Dictionary for B2B Quoting and CPQ
 
 Standardise how quote speed, approval efficiency, commercial control, quality and commercial outcomes are defined and measured.
