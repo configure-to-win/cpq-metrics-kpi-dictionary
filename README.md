@@ -104,7 +104,7 @@ In the CSV, multiple required fields are separated with `|`. In the JSON file, `
 
 The JSON representation can be used in applications, documentation generators, analytics pipelines and validation workflows. The JSON Schema validates the published structure, not organisation-specific source data or calculated KPI results.
 
-For the Configure to WIN API and developer documentation, see [configure.win/developers](https://configure.win/developers).
+For supported integration endpoints and data, see the [Configure to WIN API documentation](https://configure.win/developers)
 
 ## Measurement principles
 
