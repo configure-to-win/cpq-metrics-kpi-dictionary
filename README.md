@@ -1,19 +1,19 @@
 # CPQ Metrics & KPI Dictionary for B2B Quoting and CPQ
 
-Standardise how quote speed, approval efficiency, commercial control, quality and commercial outcomes are defined and measured.
+Define and measure quote speed, approval efficiency, commercial exceptions, margin risk and quote outcomes using 14 vendor-neutral CPQ KPIs.
 
-This repository accompanies the [CPQ Metrics KPI Dictionary by Configure to WIN](https://configure.win/resources/cpq-metrics). The website is the primary resource page; this repository provides the downloadable workbook, machine-readable data, validation schema, worked examples and contribution workflow.
+The dictionary includes formulas, reporting grain and required source fields. Use the dashboard specification, implementation checklist and fictional examples to plan and test your own reporting.
 
 ## Get the dictionary
 
-- [Download the latest release](../../releases/latest)
-- [Open the Excel workbook](template/cpq-metrics-kpi-dictionary.xlsx)
-- [Open the CSV dictionary](data/cpq-metrics.csv)
-- [Open the JSON dictionary](data/cpq-metrics.json)
-- [View the JSON Schema](schema/cpq-metric.schema.json)
-- [Explore the Kaggle dataset](https://www.kaggle.com/datasets/configuretowin/cpq-metrics-and-kpi-dictionary-for-b2b-quoting)
-- [Open the CPQ Metrics resource](https://configure.win/resources/cpq-metrics)
-- [Read the methodology](docs/methodology.md)
+- [Download the latest CPQ KPI Dictionary release](https://github.com/configure-to-win/cpq-metrics-kpi-dictionary/releases/latest)
+- [Preview the Excel CPQ KPI Dictionary](template/cpq-metrics-kpi-dictionary.xlsx)
+- [Open the CPQ metrics CSV](data/cpq-metrics.csv)
+- [Open the CPQ metrics JSON](data/cpq-metrics.json)
+- [View the CPQ metric JSON Schema](schema/cpq-metric.schema.json)
+- [Explore the CPQ Metrics & KPI Dictionary on Kaggle](https://www.kaggle.com/datasets/configuretowin/cpq-metrics-and-kpi-dictionary-for-b2b-quoting)
+- [Read the CPQ KPI guide for quote speed, approvals and margin risk](https://configure.win/resources/cpq-metrics)
+- [Read the KPI measurement methodology](docs/methodology.md)
 
 ## What the dictionary contains
 
@@ -121,6 +121,16 @@ For comparable and reproducible results:
 
 See [Methodology](docs/methodology.md) and [Limitations](docs/limitations.md).
 
+## From CPQ metrics to quote controls
+
+Use the dictionary to agree on definitions and map the events, measures and outcomes each KPI needs. Active processing time may require separate measurement, and quote conversion may require customer or order outcomes from your CRM or order system.
+
+If your analysis points to a pricing or approval issue, review the controls that shape the underlying quote decision in Configure to WIN:
+
+- **Margin risk and rebate dependency.** Use [custom margin calculations](https://configure.win/custom-cpq-margin-calculations) to define expected margin using your sales, costs, rebates and vendor incentives.
+- **Discount and floor-price exceptions.** Use [configurable quote validation rules](https://configure.win/configurable-cpq-quote-validation-rules) to check quoted values and calculated measures against your commercial policy.
+- **Approval routing and review steps.** Use [configurable quote approval rules](https://configure.win/configurable-cpq-quote-approval-rules) to define which exceptions require review and which groups should review them.
+
 ## Versioning and releases
 
 The repository uses versioned definitions.
@@ -153,6 +163,6 @@ When reusing or adapting the workbook, data or documentation, follow the attribu
 
 ## About Configure to WIN
 
-Configure to WIN develops tools and software for B2B quote control, pricing governance, commercial calculation, approval management and decision traceability.
+[Configure to WIN](https://configure.win/) provides configurable CPQ for B2B teams with complex pricing calculations and approval requirements.
 
-Learn more at [Configure to WIN](https://configure.win/).
+Explore [configurable CPQ for complex B2B pricing](https://configure.win/custom-cpq-software-for-complex-pricing) to see how your own calculation models can drive quote validation and approval rules.
