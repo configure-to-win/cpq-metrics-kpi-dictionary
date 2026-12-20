@@ -12,7 +12,7 @@ The dictionary includes formulas, reporting grain and required source fields. Us
 - [Open the CPQ metrics JSON](data/cpq-metrics.json)
 - [View the CPQ metric JSON Schema](schema/cpq-metric.schema.json)
 - [Explore the CPQ Metrics & KPI Dictionary on Kaggle](https://www.kaggle.com/datasets/configuretowin/cpq-metrics-and-kpi-dictionary-for-b2b-quoting)
-- [Read the CPQ KPI guide for quote speed, approvals and margin risk](https://configure.win/resources/cpq-metrics)
+- [Read the CPQ KPI guide for quote speed, approvals and margin risk](https://configuretowin.com/resources/cpq-metrics)
 - [Read the KPI measurement methodology](docs/methodology.md)
 
 ## What the dictionary contains
@@ -104,7 +104,7 @@ In the CSV, multiple required fields are separated with `|`. In the JSON file, `
 
 The JSON representation can be used in applications, documentation generators, analytics pipelines and validation workflows. The JSON Schema validates the published structure, not organisation-specific source data or calculated KPI results.
 
-For supported integration endpoints and data, see the [Configure to WIN API documentation](https://configure.win/developers)
+For supported integration endpoints and data, see the [Configure to WIN API documentation](https://configuretowin.com/developers)
 
 ## Measurement principles
 
@@ -127,9 +127,9 @@ Use the dictionary to agree on definitions and map the events, measures and outc
 
 If your analysis points to a pricing or approval issue, review the controls that shape the underlying quote decision in Configure to WIN:
 
-- **Margin risk and rebate dependency.** Use [custom margin calculations](https://configure.win/custom-cpq-margin-calculations) to define expected margin using your sales, costs, rebates and vendor incentives.
-- **Discount and floor-price exceptions.** Use [configurable quote validation rules](https://configure.win/configurable-cpq-quote-validation-rules) to check quoted values and calculated measures against your commercial policy.
-- **Approval routing and review steps.** Use [configurable quote approval rules](https://configure.win/configurable-cpq-quote-approval-rules) to define which exceptions require review and which groups should review them.
+- **Margin risk and rebate dependency.** Use [custom margin calculations](https://configuretowin.com/custom-cpq-margin-calculations) to define expected margin using your sales, costs, rebates and vendor incentives.
+- **Discount and floor-price exceptions.** Use [configurable quote validation rules](https://configuretowin.com/configurable-cpq-quote-validation-rules) to check quoted values and calculated measures against your commercial policy.
+- **Approval routing and review steps.** Use [configurable quote approval rules](https://configuretowin.com/configurable-cpq-quote-approval-rules) to define which exceptions require review and which groups should review them.
 
 ## Versioning and releases
 
@@ -163,6 +163,6 @@ When reusing or adapting the workbook, data or documentation, follow the attribu
 
 ## About Configure to WIN
 
-[Configure to WIN](https://configure.win/) provides configurable CPQ for B2B teams with complex pricing calculations and approval requirements.
+[Configure to WIN](https://configuretowin.com/) provides configurable CPQ for B2B teams with complex pricing calculations and approval requirements.
 
-Explore [configurable CPQ for complex B2B pricing](https://configure.win/custom-cpq-software-for-complex-pricing) to see how your own calculation models can drive quote validation and approval rules.
+Explore [configurable CPQ for complex B2B pricing](https://configuretowin.com/custom-cpq-software-for-complex-pricing) to see how your own calculation models can drive quote validation and approval rules.
