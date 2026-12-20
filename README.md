@@ -153,7 +153,7 @@ Citation metadata is available in [CITATION.cff](CITATION.cff).
 
 Preferred citation:
 
-> Configure to WIN. (2026). *CPQ Metrics & KPI Dictionary for B2B Quoting and CPQ* (Version 1.0) [Data set]. https://configure.win/resources/cpq-metrics
+> Configure to WIN. (2026). *CPQ Metrics & KPI Dictionary for B2B Quoting and CPQ* (Version 1.0) [Data set]. https://configuretowin.com/resources/cpq-metrics
 
 ## License
 
