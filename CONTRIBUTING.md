@@ -145,4 +145,4 @@ Open a GitHub issue for questions about scope, terminology or contribution struc
 
 The primary resource page is:
 
-https://configure.win/resources/cpq-metrics
+https://configuretowin.com/resources/cpq-metrics
